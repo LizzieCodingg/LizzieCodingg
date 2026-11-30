@@ -91,8 +91,10 @@ I speak 4 languages:
 
 | | |
 |---|---|
-| 🇳🇱 Dutch | 🇩🇪 German |
-| 🇬🇧 English | 🇸🇪 Swedish (I'm still partly learning Swedish) |
+| 🇳🇱 Dutch |
+🇩🇪 German |
+| 🇬🇧 English |
+🇸🇪 Swedish (Intermediate) |
 
 ## 🐾 Contact
 
