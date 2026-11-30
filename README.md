@@ -8,10 +8,6 @@
 
 <br><br>
 
-<img src="https://raw.githubusercontent.com/LizzieCodingg/LizzieCodingg/b2e8f3de6a6202d6254f7c131c87887e8391a18c/9ce43a486b94fa178978b99f969c8500.jpg" alt="Header image" width="100%" style="border-radius: 25px;">
-
-<br><br>
-
 # 🌸 Lizzie's Github 🌸
 
 **Hiyaa! I'm Liz/Louisa, a webdev student who loves building cute, unique and good-looking things.**
