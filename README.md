@@ -27,15 +27,15 @@
 Second-year software development student at **Yonder** in Tilburg, the Netherlands. I love:
 
 - 🎀 cute and unique UI designs
-- 🍡 good-looking designs in general
-- 🌐 HTML / CSS / JS / PHP / MySQLi
-- 🪻 learning animations and shaders
-- 🌸 building cute-styled websites, though I can do more
-- 🎮 gaming, animation, building games and writing songs
+- 🎀 good-looking designs in general
+- 🎀 HTML / CSS / JS / PHP / MySQLi
+- 🎀 learning animations and shaders
+- 🎀 building cute-styled websites, though I can do more
+- 🎀 gaming, animation, building games and writing songs
 
 I'm always on time, I keep going when a bug gets frustrating, and I finish what I start. I'm **looking for an internship** in web development, graphics or game development.
 
-## 🍵 Tech stack
+## 🌸 Tech stack
 
 <p align="center">
   <img src="https://img.shields.io/badge/HTML5-D9DEFA?style=for-the-badge&logo=html5&logoColor=5B3F47"/>
@@ -48,13 +48,13 @@ I'm always on time, I keep going when a bug gets frustrating, and I finish what 
   <img src="https://img.shields.io/badge/Python-D9DEFA?style=for-the-badge&logo=python&logoColor=5B3F47"/>
 </p>
 
-## 🌱 Learning
+## 🐾 Learning
 
 - Making animations using **shaders**, **three.js** and more
 - Making minigames using JavaScript
 - Saying out loud what I don't understand, and starting tasks faster
 
-## 🍰 Current projects
+## 🌸 Current projects
 
 **🌸 My personal portfolio** ([see it live](https://lizziecodingg.github.io/Portofolio/)) with:
 - information about myself
@@ -62,14 +62,14 @@ I'm always on time, I keep going when a bug gets frustrating, and I finish what 
 - a LIVE wallpaper that changes from sun to moon depending on your laptop's current time
 - shader animations made with petals
 
-**🐱 A mini videogame inspired by Journey of the Prairie King from Stardew Valley:**
+**🌸 A mini videogame inspired by Journey of the Prairie King from Stardew Valley:**
 - a cat entity (you play as the cat)
 - mice enemies
 - a ball of yarn as your weapon
 - milk, catnip and more as buffs
 - different levels (working on this)
 
-## 🛍️ First project
+## 🌸 First project
 
 **Liz's Boutique Webshop**, a full CRUD webshop with:
 - login and signup
@@ -78,14 +78,14 @@ I'm always on time, I keep going when a bug gets frustrating, and I finish what 
 - a sakura logo animation
 - a consistent layout across all pages
 
-## 🎓 Education and experience
+## 🐾 Education and experience
 
 - **Software Developer (Web Development)** at Yonder, Tilburg (since September 2025)
 - **Exchange programme:** I went to a school in Spain to work with them and build our own web applications
 - **Yonder excellence programme:** business course with my own business plan for a game development company, including a trip to Ireland
 - **Cashier at Lidl** (since November 2026), after working at **Kruidvat** (June 2025 to October 2026)
 
-## 🗣️ Languages
+## 🐾 Languages
 
 I speak 4 languages:
 
@@ -94,7 +94,7 @@ I speak 4 languages:
 | 🇳🇱 Dutch | 🇩🇪 German |
 | 🇬🇧 English | 🇸🇪 Swedish (I'm still partly learning Swedish) |
 
-## 💌 Contact
+## 🐾 Contact
 
 <p align="center">
   <b>GitHub:</b> @LizzieCodingg<br>
@@ -102,7 +102,7 @@ I speak 4 languages:
   <b>School email:</b> 40214216@yonder.nl
 </p>
 
-## 📊 My stats
+## 🐾 My stats
 
 <div align="center">
 
