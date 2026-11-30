@@ -1,75 +1,58 @@
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=LizzieCodingg&label=Profile%20views&color=ff6f91&style=plastic" alt="LizzieCodingg" /> </p>
+<div align="center">
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/LizzieCodingg/LizzieCodingg/b2e8f3de6a6202d6254f7c131c87887e8391a18c/9ce43a486b94fa178978b99f969c8500.jpg"
-    width="100%"
-    style="border-radius: 25px;"
-  />
-</p>
+<img src="banner.svg" alt="Louisa Sophie Müller, creative developer" width="100%">
 
-<h1 align="center">
-  🌸 Lizzie's Github 🌸
-</h1>
+<br>
 
----
+**Hi, I'm Louisa, or Liz online!**
+I make cute, interactive things for the web and for games.
 
-## 🌸 About Me
-Hiyaa! I’m Liz/Louisa, a webdev student who loves:
-- cute & unique UI designs  
-- good looking designs  
-- HTML/CSS/JS/PHP/MYSQLI
-- learning animations & shaders  
-- building cute‑styled websites, tho I can do more.
-## 🌸 Languages
-- I speak 4 languages:
-- Dutch
-- German
-- English
-- Swedish (I'm still partly learning swedish)  
-## 🌸 Learning
-- I'm also learning to make animations using shaders, three.js and more.
-- I'm also learning to make minigames using javascript.
----
+<br>
 
-## 🖥️ Tech Stack
-<p align="center">
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-</p>
+[![Portfolio](https://img.shields.io/badge/Portfolio-F7C3CF?style=flat-square&logo=githubpages&logoColor=5B3F47)](https://lizziecodingg.github.io/Portofolio/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-D9DEFA?style=flat-square&logo=linkedin&logoColor=5B3F47)](https://www.linkedin.com/in/louisa-m%C3%BCller-64b39a3ab/)
+[![X](https://img.shields.io/badge/@LizzieCodingg-FFE4D3?style=flat-square&logo=x&logoColor=5B3F47)](https://x.com/LizzieCodingg)
 
----
-## 🖥️ Current Projects
-My personal portofolio with:
-- information about myself.
-- contact information.
-- a LIVE wallpaper that changes from sun to moon depending on ur laptops current time.
-- Shader animations done with use of petals.
+✿ ･ﾟ: *✧･ﾟ:* ✿ *:･ﾟ✧*:･ﾟ ✿
 
-A mini videogame inspired by Priare King from Stardew Valley:
-- cat entity (you play as the cat).
-- mice enemies.
-- ball of yarn as weapon.
-- milk, catnip and more as buffs.
-- different levels (working on this).
+</div>
 
-## 🖥️ First Project
-**Liz’s Boutique Webshop**  
-A full CRUD webshop with:
-- login & signup.  
-- shopping cart.  
-- product reviews.  
-- sakura logo animation.  
-- consistent layout across pages.  
+## 🌸 About me
 
----
+- 🎓 Second-year software development student at **Yonder** in Tilburg
+- 🪻 Learning **shaders** in three.js, my favourite rabbit hole
+- 🎮 I love gaming, animation, building games and writing songs
+- 🍡 Always on time, I never give up on a bug, and I finish what I start
+- 🌷 **Looking for an internship** in web development, graphics or game development
 
-## 🌸 Contact
-You can contact me at:
-<p align="center">
-  <b>GitHub:</b> @LizzieCodingg  
-  <b>Private Email:</b> Louisasophie2008@gmail.com <br>
-  <b>School Email: </b> 40214216@yonder.nl
-</p>
+## 🍵 Tools I use
+
+![HTML](https://img.shields.io/badge/HTML-D9DEFA?style=flat-square&logo=html5&logoColor=5B3F47)
+![CSS](https://img.shields.io/badge/CSS-D9DEFA?style=flat-square&logo=css3&logoColor=5B3F47)
+![JavaScript](https://img.shields.io/badge/JavaScript-D9DEFA?style=flat-square&logo=javascript&logoColor=5B3F47)
+![PHP](https://img.shields.io/badge/PHP-D9DEFA?style=flat-square&logo=php&logoColor=5B3F47)
+![MySQLi](https://img.shields.io/badge/MySQLi-D9DEFA?style=flat-square&logo=mysql&logoColor=5B3F47)
+![three.js](https://img.shields.io/badge/three.js-D9DEFA?style=flat-square&logo=threedotjs&logoColor=5B3F47)
+![Blender](https://img.shields.io/badge/Blender-D9DEFA?style=flat-square&logo=blender&logoColor=5B3F47)
+![Python](https://img.shields.io/badge/Python-D9DEFA?style=flat-square&logo=python&logoColor=5B3F47)
+
+## 🌱 What I'm working on
+
+- Expanding my [portfolio](https://lizziecodingg.github.io/Portofolio/) with new three.js experiments
+- My own game project
+- Getting better at explaining what I'm stuck on, out loud
+
+## 📊 My stats
+
+<div align="center">
+
+<img height="150" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=LizzieCodingg&show_icons=true&bg_color=FFF7F0&title_color=B4506A&text_color=5B3F47&icon_color=E4677F&border_color=F7C3CF&hide_title=false">
+<img height="150" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LizzieCodingg&layout=compact&bg_color=FFF7F0&title_color=B4506A&text_color=5B3F47&border_color=F7C3CF">
+
+<br>
+
+✿ ･ﾟ: *✧･ﾟ:* ✿ *:･ﾟ✧*:･ﾟ ✿
+
+<sub>made with sakura and a lot of tea 🍵</sub>
+
+</div>
